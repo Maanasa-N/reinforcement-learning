@@ -111,3 +111,8 @@ After completing this experiment, the following concepts were understood:
 - Random agent behavior in CartPole
 
 ---
+## CartPole-v1 Environment Visualization
+
+The animation below shows one complete episode of the **CartPole-v1** environment controlled by a **random agent**. At each time step, the agent randomly selects either **Move Left (0)** or **Move Right (1)**. Since the agent does not learn from previous actions, it is unable to consistently balance the pole, causing the episode to terminate after a limited number of steps.
+
+![CartPole Random Agent](outputs/cartpole_random_agent.gif)
