@@ -1,6 +1,6 @@
 # Takeover-Aware Offline Reinforcement Learning for Music Recommendation on Yambda-50M
 
-**Interactive demo:** https://maanasa-8101.github.io/takeover-aware-offline-rl/
+**Interactive demo:**  https://maanasa-n.github.io/reinforcement-learning/takeover-aware-offline-rl/
 
 ## Problem
 
@@ -30,7 +30,7 @@ The fused model beats History by +0.039 on Listen+ (significant) and ties it on 
 |---|---|
 | `notebooks/` | The six notebooks, run in order: 01 data understanding and preprocessing → 02 baselines → 03 RL baselines → 04 takeover ideas → 05 offline estimates → 06 history fusion |
 | `Output/` | Saved result tables from each stage: `baselines/` (notebook 02), `rl_runs/` (03–04), `ope/` (05), `fusion/` (06) |
-| `demo/` | `Takeover_RL_Demo.html`: the interactive demo page (runs in any browser, no setup). `template.html`: its page template. `full/`: test-day results and rankings used by the demo. `live/`: the live demo app |
+| `demo/` | `app/`: the "Made for you" demo app, online version (results for three listeners precomputed with the trained model). `live/`: the same app run locally with the trained model. `Takeover_RL_Demo.html`: an earlier replay demo. `full/`: test-day results and rankings |
 | `figures/` | `design/`: high-level and low-level architecture diagrams. `results/`: dataset analysis figures |
 
 ## Running
@@ -40,8 +40,8 @@ The fused model beats History by +0.039 on Listen+ (significant) and ties it on 
 **Requirements.** Python 3.10+ with `numpy`, `pandas`, `pyarrow>=15`, `scipy`, `torch`, `matplotlib`.
 
 **Demo.**
-- Open `demo/Takeover_RL_Demo.html` in a browser, or use the interactive demo link above. It runs with precomputed results.
-  
+- Use the interactive demo link above. It opens `demo/app/`, which shows three listeners with answers computed in advance by the trained model.
+
 ## Acknowledgement
 
 The base MDP on Yambda follows Matveev et al. (2026, arXiv:2607.02818). Dataset: Yambda-50M by Yandex (arXiv:2505.22238).
