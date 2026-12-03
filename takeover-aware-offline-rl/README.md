@@ -1,6 +1,6 @@
 # Takeover-Aware Offline Reinforcement Learning for Music Recommendation on Yambda-50M
 
-**Interactive demo:**  https://github.com/Maanasa-N/reinforcement-learning/tree/main/takeover-aware-offline-rl
+**Interactive demo:**  https://maanasa-n.github.io/reinforcement-learning/takeover-aware-offline-rl/demo/app/
 
 ## Problem
 
