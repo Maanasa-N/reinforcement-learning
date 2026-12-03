@@ -41,8 +41,7 @@ The fused model beats History by +0.039 on Listen+ (significant) and ties it on 
 
 **Demo.**
 - Open `demo/Takeover_RL_Demo.html` in a browser, or use the interactive demo link above. It runs with precomputed results.
-- The live demo scores the whole catalogue for a chosen listener with the trained model. Run `demo/live/run_live.bat` (or `python demo/live/server.py`), then open http://127.0.0.1:7860. It needs three files that are too large for GitHub: the trained model `demo/full/iql_BC_model.pt` (431 MB, from notebook 04), `processed/listens.parquet` (from notebook 01) and `demo/live/cache.npz` (built by `demo/live/build_cache.py`).
-
+  
 ## Acknowledgement
 
 The base MDP on Yambda follows Matveev et al. (2026, arXiv:2607.02818). Dataset: Yambda-50M by Yandex (arXiv:2505.22238).
